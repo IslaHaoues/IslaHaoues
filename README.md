@@ -1,96 +1,48 @@
-## 👋 Hi, I’m Isla
+## Hi, I'm Isla
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isla-haoues/)
+**Growth & CRO · A/B testing · funnel analysis · experimentation**
 
----
+I find where people drop out of a funnel, turn what I see into testable hypotheses, and judge the results with the right statistics. I combine 2.5 years as the sole marketer for an online EMT and paramedic training school (Facebook and Instagram campaigns, ad creative A/B tests, budget optimization) with an MSc in Computer Engineering and a degree in international business.
 
-### Tech Stack
-
-![Marketing Analytics](https://img.shields.io/badge/Marketing%20Analytics-1E90FF?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Meta Business Suite](https://img.shields.io/badge/Meta%20Business%20Suite-1877F2?style=for-the-badge&logo=meta&logoColor=white)
-![Facebook Ads](https://img.shields.io/badge/Facebook%20Ads-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram%20Analytics-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black)
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
-![A/B Testing](https://img.shields.io/badge/A%2FB%20Testing-5C6BC0?style=for-the-badge&logo=googleoptimize&logoColor=white)
-![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![HF Spaces](https://img.shields.io/badge/Hugging%20Face%20Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+Based in Istanbul · open to remote junior growth, CRO and user acquisition roles · [LinkedIn](https://www.linkedin.com/in/isla-haoues/)
 
 ---
 
-### About Me
+### Experimentation series
 
-I’m a Technical Marketing & AI Marketing Specialist with a background in Computer Engineering and International Business.
+Three projects that follow one experiment from start to finish.
 
-I focus on bridging the gap between marketing strategy and technical execution by using data analysis, machine learning, and AI-driven insights to optimize campaigns, content, and decision-making.
+| Step | Project | What it shows |
+| --- | --- | --- |
+| **1. Find the problem** | [Funnel teardown](https://github.com/IslaHaoues/babbel-funnel-teardown) | Audited a subscription app's web funnel from a paid ad to checkout: 12 friction points, 5 ICE-ranked test ideas, and an experiment brief with a sample size |
+| **2. Test a fix** | [Live A/B test](https://github.com/IslaHaoues/parlivo_ab_test) | Built and deployed a landing page with two variants, a 50/50 split in GrowthBook and GA4 tracking per variant ([live page](https://parlivoabtest.vercel.app)) |
+| **3. Read the result** | [A/B test analysis](https://github.com/IslaHaoues/landing-page-ab-test-analysis) | Analyzed a real 290,000-user test: data checks, sample ratio check, significance, confidence interval and power, ending in a don't-ship decision |
 
-My work combines KPI analysis, marketing analytics, and applied machine learning, turning raw performance data into clear, actionable marketing insights.
+### Data and machine learning
 
----
+| Project | Question | Result |
+| --- | --- | --- |
+| [Campaign response prediction](https://github.com/IslaHaoues/marketing-campaign-response-prediction) | Which customers are worth contacting? | Customers the model flags respond at 64%, against an 11.7% average |
+| [Movie recommender](https://github.com/IslaHaoues/recommender-movie-website) | Can a few ratings personalize a catalog of 26,744 movies? | About 2× as accurate as recommending the most popular movies ([live demo](https://recsys-movie-recommender.vercel.app)) |
+| [Marketing copy generator](https://github.com/IslaHaoues/Marketing-copy-NLP-final) | Can a fine-tuned language model write ad variants for creative testing? | Fluent, varied ad copy from GPT-2 Large, deployed as a web app |
+| [Instagram performance analytics](https://github.com/IslaHaoues/instagram-performance-analytics) | Which posts drive engagement? | A data check showed the dataset is likely synthetic, so its "best format" and "best hour" can't be trusted |
+| [RL task scheduler](https://github.com/IslaHaoues/RL_TASK_SCHEDULER) | Can reinforcement learning beat classic scheduling rules? | No: the learned scheduler matched first-come-first-served, while Shortest Job First won everywhere |
 
-### What I’ve Built
+### How I work
 
-#### 🔹 Instagram Performance Analytics
-Python-based analytics system that evaluates post-level engagement, timing, and content formats to identify what drives engagement and follower growth.
+- **Start from evidence.** Every test idea begins with something observed, not a hunch, and has a success rule set before launch.
+- **Compare against a baseline.** A result means little until it beats the simple option: the control page, the popularity list, the classic rule.
+- **Check the data before the result.** Mismatched groups, duplicate users, uneven splits and impossible values all come before any p-value.
+- **Say what the numbers can't tell you.** Every project lists its limitations, because decisions depend on them.
 
-Includes feature engineering, KPI analysis, and visual insight reporting for data-driven content strategy.
+### Toolkit
 
-Tech: Python · Pandas · Marketing Analytics · KPI Analysis · Data Visualization
+- **Experimentation and analytics:** GA4, GrowthBook, A/B test design, sample size and power, funnel analysis, ICE prioritization
+- **Paid media:** Meta Ads (Facebook and Instagram), Google Ads, Display & Video 360, The Trade Desk
+- **Data:** Python, pandas, NumPy, SciPy, statsmodels, scikit-learn, Google Colab
+- **Machine learning:** PyTorch, Hugging Face Transformers, recommender systems
+- **Build and ship:** HTML and CSS, Claude Code, Git and GitHub, Vercel
 
----
+### Certifications
 
-#### 🔹 Marketing Campaign Response Prediction
-Machine learning model trained on 45,000+ customer records to predict marketing campaign response and identify the most influential features affecting customer engagement.
-
-Focuses on reducing wasted spend and improving campaign targeting through data-driven insights.
-
-Tech: Machine Learning · Scikit-Learn · Feature Importance · Marketing Analytics
-
----
-
-#### 🔹 Marketing Copy Generation (NLP)
-End-to-end NLP system for generating realistic marketing copy using a fine-tuned GPT-2 language model, with evaluation using perplexity and qualitative analysis.
-
-Built to explore how generative AI can support content ideation and marketing workflows.
-
-Tech: NLP · Transformers · Text Generation · Model Evaluation
-
----
-
-#### 🔹 Movie Recommender System (Web App)
-Collaborative filtering–based personalized recommendation system deployed as a web application, combining user–item interaction data with evaluation metrics and real-time recommendations.
-
-Tech: Recommender Systems · Machine Learning · Data Pipelines · Web Deployment
-
----
-
-### Core Focus Areas
-
-- Technical & AI Marketing: KPI analysis, campaign optimization, performance reporting  
-- Marketing Analytics: data-driven insights, feature analysis, visualization  
-- Applied Machine Learning: predictive modeling for marketing use cases  
-- NLP for Marketing: content generation, language modeling, evaluation  
-- Business × Tech Alignment: translating technical results into marketing decisions  
-
----
-
-Each repository emphasizes practical marketing impact, clear methodology, and data-backed insights.
+Google Analytics · Google Ads Display · Google Ads Video · Display & Video 360 · The Trade Desk: Trading Essentials (Kokai)
