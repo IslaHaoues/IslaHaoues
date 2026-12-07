@@ -25,7 +25,6 @@ Three projects that follow one experiment from start to finish.
 | [Campaign response prediction](https://github.com/IslaHaoues/marketing-campaign-response-prediction) | Which customers are worth contacting? | Customers the model flags respond at 64%, against an 11.7% average |
 | [Movie recommender](https://github.com/IslaHaoues/recommender-movie-website) | Can a few ratings personalize a catalog of 26,744 movies? | About 2× as accurate as recommending the most popular movies ([live demo](https://recsys-movie-recommender.vercel.app)) |
 | [Marketing copy generator](https://github.com/IslaHaoues/Marketing-copy-NLP-final) | Can a fine-tuned language model write ad variants for creative testing? | Fluent, varied ad copy from GPT-2 Large, deployed as a web app |
-| [Instagram performance analytics](https://github.com/IslaHaoues/instagram-performance-analytics) | Which posts drive engagement? | A data check showed the dataset is likely synthetic, so its "best format" and "best hour" can't be trusted |
 | [RL task scheduler](https://github.com/IslaHaoues/RL_TASK_SCHEDULER) | Can reinforcement learning beat classic scheduling rules? | No: the learned scheduler matched first-come-first-served, while Shortest Job First won everywhere |
 
 ### How I work
