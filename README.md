@@ -38,8 +38,7 @@ Three projects that follow one experiment from start to finish.
 
 - **Experimentation and analytics:** GA4, GrowthBook, A/B test design, sample size and power, funnel analysis, ICE prioritization
 - **Paid media:** Meta Ads (Facebook and Instagram), Google Ads, Display & Video 360, The Trade Desk
-- **Data:** Python, pandas, NumPy, SciPy, statsmodels, scikit-learn, Google Colab
-- **Machine learning:** PyTorch, Hugging Face Transformers, recommender systems
+- **Data:** Python, pandas, Google Colab
 - **Build and ship:** HTML and CSS, Claude Code, Git and GitHub, Vercel
 
 ### Certifications
