@@ -4,7 +4,9 @@
 
 I find where people drop out of a funnel, turn what I see into testable hypotheses, and judge the results with the right statistics. I combine 2.5 years as a marketer for an EMT and paramedic training school (Facebook and Instagram campaigns, ad creative A/B tests, budget optimization) with an MSc in Computer Engineering and a degree in international business.
 
-Based in Istanbul · open to remote junior growth, CRO and user acquisition roles · [LinkedIn](https://www.linkedin.com/in/isla-haoues/)
+Based in Istanbul · open to remote junior growth, CRO and user acquisition roles · [Portfolio](https://islahaoues.github.io) · [LinkedIn](https://www.linkedin.com/in/isla-haoues/)
+
+**Portfolio: [islahaoues.github.io](https://islahaoues.github.io)**, a retro desktop with my projects, CV, experience and certificates in one place.
 
 ---
 
